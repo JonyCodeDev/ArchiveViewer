@@ -1,0 +1,366 @@
+{
+  "open": [
+    "打开压缩包…",
+    "Open Archive…"
+  ],
+  "openShort": [
+    "打开",
+    "Open"
+  ],
+  "extractAll": [
+    "全部解压…",
+    "Extract All…"
+  ],
+  "extractTo": [
+    "解压到…",
+    "Extract To…"
+  ],
+  "extractSelected": [
+    "解压所选…",
+    "Extract Selected…"
+  ],
+  "extractAllToolbar": [
+    "全部解压",
+    "Extract All"
+  ],
+  "extractSelectedToolbar": [
+    "解压所选",
+    "Extract Selected"
+  ],
+  "extract": [
+    "开始解压",
+    "Extract"
+  ],
+  "cancel": [
+    "取消",
+    "Cancel"
+  ],
+  "close": [
+    "关闭",
+    "Close"
+  ],
+  "done": [
+    "完成",
+    "Done"
+  ],
+  "up": [
+    "上一级",
+    "Enclosing Folder"
+  ],
+  "root": [
+    "压缩包根目录",
+    "Archive Root"
+  ],
+  "name": [
+    "名称",
+    "Name"
+  ],
+  "size": [
+    "大小",
+    "Size"
+  ],
+  "packed": [
+    "压缩后大小",
+    "Packed Size"
+  ],
+  "modified": [
+    "修改日期",
+    "Modified"
+  ],
+  "emptyTitle": [
+    "浏览压缩包，从这里开始",
+    "Browse an archive"
+  ],
+  "emptyDetail": [
+    "打开或拖入一个 RAR、ZIP 或 7z 压缩包，浏览文件并安全解压。",
+    "Open or drop a RAR, ZIP or 7z archive to browse and safely extract its files."
+  ],
+  "formats": [
+    "RAR · RAR5 · ZIP · ZIP64 · 7z · 密码保护 · 多卷压缩包",
+    "RAR · RAR5 · ZIP · ZIP64 · 7z · Encrypted · Multi-volume"
+  ],
+  "emptyFolder": [
+    "此目录为空",
+    "This folder is empty"
+  ],
+  "loading": [
+    "正在读取压缩包…",
+    "Reading archive…"
+  ],
+  "extracting": [
+    "正在解压",
+    "Extracting"
+  ],
+  "dependency": [
+    "正在处理 solid 前置数据…",
+    "Decoding solid archive dependencies…"
+  ],
+  "publish": [
+    "正在写入已校验的文件…",
+    "Saving verified file…"
+  ],
+  "cancelling": [
+    "正在取消并清理临时文件…",
+    "Cancelling and cleaning up…"
+  ],
+  "items": [
+    "项",
+    "items"
+  ],
+  "selected": [
+    "已选择",
+    "selected"
+  ],
+  "folder": [
+    "文件夹",
+    "Folder"
+  ],
+  "encrypted": [
+    "已加密",
+    "Encrypted"
+  ],
+  "link": [
+    "链接（不支持解压）",
+    "Link (extraction unsupported)"
+  ],
+  "destination": [
+    "解压位置",
+    "Extraction Destination"
+  ],
+  "destinationHelp": [
+    "文件将按压缩包内的相对路径写入以下目录。",
+    "Files retain their archive-relative paths inside this directory."
+  ],
+  "choose": [
+    "选择…",
+    "Choose…"
+  ],
+  "destinationPath": [
+    "最终目标目录",
+    "Final destination folder"
+  ],
+  "selectionHelp": [
+    "将所选文件或文件夹直接解压到目标目录，文件夹内部结构保持不变。",
+    "Extract selected items directly into the destination, preserving contents inside selected folders."
+  ],
+  "allHelp": [
+    "解压压缩包中的所有文件和文件夹。",
+    "Extract every file and folder in this archive."
+  ],
+  "safeHelp": [
+    "冲突时会询问；已完成的文件会在取消后保留。",
+    "You will be asked about conflicts. Completed files are kept if cancelled."
+  ],
+  "passwordTitle": [
+    "此压缩包需要密码",
+    "Password Required"
+  ],
+  "password": [
+    "密码",
+    "Password"
+  ],
+  "passwordHelp": [
+    "密码仅用于当前压缩包，不会保存到磁盘。",
+    "Your password stays in memory for this archive only."
+  ],
+  "unlock": [
+    "继续",
+    "Continue"
+  ],
+  "wrongPassword": [
+    "密码不正确，请重新输入。",
+    "Incorrect password. Please try again."
+  ],
+  "conflictTitle": [
+    "目标中已存在文件",
+    "Files Already Exist"
+  ],
+  "conflictHelp": [
+    "为本次解压选择统一处理方式。替换会覆盖已有普通文件。",
+    "Choose a policy for this extraction. Replace overwrites existing regular files."
+  ],
+  "replace": [
+    "替换已有文件",
+    "Replace Existing Files"
+  ],
+  "skip": [
+    "跳过已有文件",
+    "Skip Existing Files"
+  ],
+  "dictionaryTitle": [
+    "需要较大的解压字典",
+    "Large Dictionary Required"
+  ],
+  "dictionaryHelp": [
+    "此操作超过默认 1 GiB 字典限制，可能占用大量内存。是否允许本次操作使用所需字典？",
+    "This exceeds the default 1 GiB dictionary limit and may use substantial memory. Allow the requested dictionary for this operation?"
+  ],
+  "required": [
+    "所需字典",
+    "Required dictionary"
+  ],
+  "allow": [
+    "允许并继续",
+    "Allow and Continue"
+  ],
+  "errorTitle": [
+    "无法完成操作",
+    "Operation Could Not Complete"
+  ],
+  "error1": [
+    "这不是有效或支持的 RAR、ZIP 或 7z 压缩包。",
+    "This is not a valid or supported RAR, ZIP or 7z archive."
+  ],
+  "error2": [
+    "数据校验失败或压缩包已损坏。加密文件也可能使用了错误密码。",
+    "Data verification failed or the archive is damaged. Encrypted data may also have an incorrect password."
+  ],
+  "error3": [
+    "需要输入密码。",
+    "A password is required."
+  ],
+  "error4": [
+    "密码不正确。",
+    "The password is incorrect."
+  ],
+  "error5": [
+    "无法打开压缩包，请检查文件是否存在及访问权限。",
+    "Cannot open the archive. Check its location and access permissions."
+  ],
+  "error6": [
+    "无法读取压缩包。",
+    "Cannot read the archive."
+  ],
+  "error7": [
+    "无法写入目标目录，请检查访问权限。",
+    "Cannot write to the destination. Check access permissions."
+  ],
+  "error8": [
+    "磁盘可用空间不足。",
+    "The disk does not have enough free space."
+  ],
+  "error9": [
+    "解压字典超过允许的内存限制。",
+    "The dictionary exceeds the permitted memory limit."
+  ],
+  "error10": [
+    "缺少分卷。请将全部分卷放在同一目录，并打开第一卷。",
+    "A volume is missing. Place all volumes in the same folder and open the first volume."
+  ],
+  "error11": [
+    "操作已取消。",
+    "The operation was cancelled."
+  ],
+  "error12": [
+    "检测到不安全的路径、符号链接或文件类型冲突。未向该路径写入文件。",
+    "An unsafe path, symbolic link or file-type conflict was detected. Nothing was written to that path."
+  ],
+  "error13": [
+    "存在路径冲突。压缩包中的重复路径、大小写或 Unicode 等价名称无法安全合并。",
+    "Paths conflict. Duplicate, case-equivalent or Unicode-equivalent archive names cannot be safely merged."
+  ],
+  "error14": [
+    "第一版不解压符号链接、硬链接和其他重定向条目。请改为选择普通文件解压。",
+    "Symbolic links, hard links and other redirections cannot be extracted in this version. Select regular files instead."
+  ],
+  "error15": [
+    "没有足够内存完成解压。",
+    "There is not enough memory to extract this archive."
+  ],
+  "error17": [
+    "发生未预期的归档错误。",
+    "An unexpected archive error occurred."
+  ],
+  "finished": [
+    "解压完成",
+    "Extraction Complete"
+  ],
+  "completedFiles": [
+    "已完成文件",
+    "Files completed"
+  ],
+  "skippedFiles": [
+    "已跳过文件",
+    "Files skipped"
+  ],
+  "reveal": [
+    "在 Finder 中显示",
+    "Show in Finder"
+  ],
+  "settings": [
+    "设置…",
+    "Settings…"
+  ],
+  "settingsTitle": [
+    "设置",
+    "Settings"
+  ],
+  "language": [
+    "界面语言",
+    "Language"
+  ],
+  "system": [
+    "跟随系统",
+    "Follow System"
+  ],
+  "languageHelp": [
+    "立即应用到界面和菜单，保留当前任务与浏览位置。",
+    "Applies immediately to the interface and menus without resetting your work."
+  ],
+  "about": [
+    "关于 ArchiveViewer",
+    "About ArchiveViewer"
+  ],
+  "aboutDetail": [
+    "Apple Silicon 原生 RAR、ZIP 与 7z 查看解压工具",
+    "A native RAR, ZIP and 7z browser and extractor for Apple Silicon"
+  ],
+  "license": [
+    "第三方许可证",
+    "Third-party License"
+  ],
+  "archive": [
+    "压缩包",
+    "Archive"
+  ],
+  "selectAll": [
+    "全选",
+    "Select All"
+  ],
+  "info": [
+    "信息",
+    "Info"
+  ],
+  "engine": [
+    "解压引擎",
+    "Archive Engine"
+  ],
+  "noPreview": [
+    "文件内容预览暂未提供，可选择解压后查看。",
+    "Content preview is not available. Extract files to view them."
+  ],
+  "cancelSummary": [
+    "已取消；已完成的文件保留在目标目录。",
+    "Cancelled. Completed files remain in the destination."
+  ],
+  "invalidDestination": [
+    "请选择一个绝对目录路径。",
+    "Choose an absolute directory path."
+  ],
+  "changePassword": [
+    "重新输入密码",
+    "Try Another Password"
+  ],
+  "cancelOperation": [
+    "取消操作",
+    "Cancel Operation"
+  ],
+  "error18": [
+    "存在路径冲突。压缩包中的重复路径、大小写或 Unicode 等价名称无法安全合并。",
+    "Paths conflict. Duplicate, case-equivalent or Unicode-equivalent archive names cannot be safely merged."
+  ],
+  "dropArchive": [
+    "松开以打开 RAR、ZIP 或 7z 压缩包",
+    "Drop to open RAR, ZIP or 7z archive"
+  ]
+}

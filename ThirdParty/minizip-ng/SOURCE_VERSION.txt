@@ -1,0 +1,16 @@
+Component: minizip-ng
+Upstream: https://github.com/zlib-ng/minizip-ng
+Release: 4.2.2
+Source archive: https://github.com/zlib-ng/minizip-ng/archive/refs/tags/4.2.2.tar.gz
+SHA-256: 71af7b9799856d8b03619df3949e9c1be9703f8de0795af71399ba283cb27aac
+Downloaded: 2026-09-15
+License: zlib license (see LICENSE)
+
+Local hardening patch: mz_zip_rw.c passes the actual extra-field buffer length
+to mz_zip_extrafield_find instead of INT32_MAX. This avoids signed-overflow
+undefined behavior in the upstream bound counter without changing ZIP decoding.
+
+ArchiveViewer builds the decompression-only core with Store, Deflate, ZIP64,
+PKWARE traditional encryption, WinZip AES, split-volume, iconv, and Apple
+Security framework crypto support. Archive creation and optional BZip2, LZMA,
+PPMd, Zstandard, and compatibility APIs are disabled.

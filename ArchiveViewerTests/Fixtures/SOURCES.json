@@ -1,0 +1,277 @@
+[
+  {
+    "file": "test_read_format_rar.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar.rar.uu",
+    "git_blob_sha": "f197a2983302f5829de2719bdddcf43b8c59b201",
+    "sha256": "d421b86f6290aefad61b2a36737253b2b30fe27c156bd95abfc230f24fe0307e"
+  },
+  {
+    "file": "test_read_format_rar_unicode.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar_unicode.rar.uu",
+    "git_blob_sha": "8469e995bc381f1e2532594ad6d555382f32277f",
+    "sha256": "3dc3d2a8f3f6cbfeeb6f45b3bb09fa7b2bf4b52e10e80df29217fdeaa9dbda45"
+  },
+  {
+    "file": "test_read_format_rar5_unicode.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar5_unicode.rar.uu",
+    "git_blob_sha": "515b8657fba24e7a3461b00ab454ca8b748e812d",
+    "sha256": "062c77fb1d47efbd5a468609a9c283ecb0b4cae43b0f6778935c41a975cedee9"
+  },
+  {
+    "file": "test_read_format_rar5_compressed.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar5_compressed.rar.uu",
+    "git_blob_sha": "dbd42f09cbb654ad1245dea4c433973f7fef5b5a",
+    "sha256": "68f9d7e2662cd5bc5607ba9c6bf1edbf121cf3b08011a7d8643091791750a7c8"
+  },
+  {
+    "file": "test_read_format_rar5_stored.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar5_stored.rar.uu",
+    "git_blob_sha": "afd565ff97d461dad905185f83860ecb2f1bccf8",
+    "sha256": "35d75e315d164d2e329afc28f7d844f013271b4fcffd4ddd78efcdd114a383a7"
+  },
+  {
+    "file": "test_read_format_rar5_multiple_files_solid.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar5_multiple_files_solid.rar.uu",
+    "git_blob_sha": "8ba78774dc48578ce8104ab380e73019d46ffcc2",
+    "sha256": "0aa2c652c06304dedd93019663c1d52d5e85055d5fdb8045bfcc4345b90b4a0f"
+  },
+  {
+    "file": "test_read_format_rar4_encrypted.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar4_encrypted.rar.uu",
+    "git_blob_sha": "584183b4a46f6ae5eee33e1946aa705682a5c80c",
+    "sha256": "c30dc6d10e59aaab1c863afa469d188c644a22d67d6e50ac7ca887e520f5fc8b"
+  },
+  {
+    "file": "test_read_format_rar4_encrypted_filenames.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar4_encrypted_filenames.rar.uu",
+    "git_blob_sha": "3d7aa806a86dc93701ce9c71940fcc2334bd2daa",
+    "sha256": "0201a8cd86c15c117c7541d841c36c0dbabb4824396f19889db5f7d5364e7ef9"
+  },
+  {
+    "file": "test_read_format_rar5_encrypted.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar5_encrypted.rar.uu",
+    "git_blob_sha": "0a52fa26bb3c92e09b63f87274fedd81e4f171a9",
+    "sha256": "72b69a1d5f5757511e683a9207166c60e91ce0846ae446b8b332b085f9e0ba48"
+  },
+  {
+    "file": "test_read_format_rar5_encrypted_filenames.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar5_encrypted_filenames.rar.uu",
+    "git_blob_sha": "931240a16d49808cfe8bae95a2131b3c0236db34",
+    "sha256": "b2b98004c9cbf4f2a4000380ad47a16dea99f2d50835b1602c40d724eb82c300"
+  },
+  {
+    "file": "test_read_format_rar5_symlink.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar5_symlink.rar.uu",
+    "git_blob_sha": "f603e3c04db50271a0298339a3415c66980ab662",
+    "sha256": "a7336968564786ea5ff106fff2f6ef8dfd8ad5ecca86fbd1db3d63ba42bcd29a"
+  },
+  {
+    "file": "test_read_format_rar5_hardlink.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar5_hardlink.rar.uu",
+    "git_blob_sha": "0ec085d478d562c54c050284cd9ffb09ff590da6",
+    "sha256": "2a0494afad63dcf7a5522afd593bde0cb42f53744888397febf112c00853f3d0"
+  },
+  {
+    "file": "test_rar_multivolume_multiple_files.part1.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_rar_multivolume_multiple_files.part1.rar.uu",
+    "git_blob_sha": "fee150c1a59635cdf6459eee29979eaa52e3e191",
+    "sha256": "ca95fb03d0544f1a9e872feea91cc501c8cf89e7ae7e9edb921fba1046f731a3"
+  },
+  {
+    "file": "test_rar_multivolume_multiple_files.part2.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_rar_multivolume_multiple_files.part2.rar.uu",
+    "git_blob_sha": "012399a5c1ddb50d63390a24f3ac95aaa9f918f6",
+    "sha256": "ce877fccfa490bf46fbca288fa6fecba8168181f9d0be64f8df73b1d618b0832"
+  },
+  {
+    "file": "test_rar_multivolume_multiple_files.part3.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_rar_multivolume_multiple_files.part3.rar.uu",
+    "git_blob_sha": "186a54e542be4783c0247f777e9f9bb5d8917241",
+    "sha256": "a054d2d6b598824d1f14f7f0420bf04536f3bb25e948435b736d76c4c5e8d619"
+  },
+  {
+    "file": "test_rar_multivolume_multiple_files.part4.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_rar_multivolume_multiple_files.part4.rar.uu",
+    "git_blob_sha": "acd138d3033449e7ac0d5fc2b2aa718fcf479ae2",
+    "sha256": "eaa5011902aaa41a496833eb779e754836b243fda5963907734b65bf8288c5c6"
+  },
+  {
+    "file": "test_rar_multivolume_multiple_files.part5.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_rar_multivolume_multiple_files.part5.rar.uu",
+    "git_blob_sha": "d5ff36ac6fcc634cfb67bd629a5309d61a02b35b",
+    "sha256": "aa1887b9f908c6966d012975d61ab656284317f8d8fe5a0ddf67889d6e37a5e0"
+  },
+  {
+    "file": "test_rar_multivolume_multiple_files.part6.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_rar_multivolume_multiple_files.part6.rar.uu",
+    "git_blob_sha": "5ac835017e2ffe59b9821172e8a30c6d1fb46d47",
+    "sha256": "8ce3cfea40664ee2e03f1c6d4341b82e4f82e1b5569bf46761c929a32c612b9f"
+  },
+  {
+    "file": "test_read_format_rar5_multiarchive_solid.part01.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar5_multiarchive_solid.part01.rar.uu",
+    "git_blob_sha": "af4addf62d6960dc2c5a5133401fe503aee41e88",
+    "sha256": "6607f575dad0b28aaeb02298b4c04a0e5a606e77f952127d2d9e346f60616a26"
+  },
+  {
+    "file": "test_read_format_rar5_multiarchive_solid.part02.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar5_multiarchive_solid.part02.rar.uu",
+    "git_blob_sha": "1d77567e3e2b9b846b1688afc0b997c453735e71",
+    "sha256": "eb119ed53511905ca6f1844c164b6246d8fcdca0d1f38a8e3fb13da9c0932fbd"
+  },
+  {
+    "file": "test_read_format_rar5_multiarchive_solid.part03.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar5_multiarchive_solid.part03.rar.uu",
+    "git_blob_sha": "4ec0e551fd1f324a7136916f182d97ebc751ff8b",
+    "sha256": "e814c3dbdaf3f613fd25c840065d25543f31e6b6c95505e7e25f47867a4812bd"
+  },
+  {
+    "file": "test_read_format_rar5_multiarchive_solid.part04.rar",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_rar5_multiarchive_solid.part04.rar.uu",
+    "git_blob_sha": "efba21d5076b5bea813451adb78e3dce6cdb4d0e",
+    "sha256": "9ff5a4e633b0e82a2ce6e022f3d389654dbb77a0906a34f107676d6673989c9f"
+  },
+  {
+    "file": "storeonly.zip",
+    "url": "https://github.com/zlib-ng/minizip-ng/blob/4.2.2/test/fuzz/unzip_fuzzer_seed_corpus/storeonly.zip",
+    "release": "4.2.2",
+    "sha256": "10be91b65ae959268529a0609d0d77a7b7a80d62f99b65107710330e93634232"
+  },
+  {
+    "file": "zip64.zip",
+    "url": "https://github.com/zlib-ng/minizip-ng/blob/4.2.2/test/fuzz/unzip_fuzzer_seed_corpus/zip64.zip",
+    "release": "4.2.2",
+    "sha256": "02ad3be3667c8126645d757a15c62d9a933b4069b7fd08fcdfdf9e04c574b157"
+  },
+  {
+    "file": "encrypted_pkcrypt.zip",
+    "url": "https://github.com/zlib-ng/minizip-ng/blob/4.2.2/test/fuzz/unzip_fuzzer_seed_corpus/encrypted_pkcrypt.zip",
+    "release": "4.2.2",
+    "sha256": "2378032546f34ff78122c22bd5090a88c768eb685ad4ae514b66a3917bf8d33d"
+  },
+  {
+    "file": "encrypted_wzaes.zip",
+    "url": "https://github.com/zlib-ng/minizip-ng/blob/4.2.2/test/fuzz/unzip_fuzzer_seed_corpus/encrypted_wzaes.zip",
+    "release": "4.2.2",
+    "sha256": "04901b2ca80bbac14595b935fb3fc3e79aa7032f6a058353c22f157e6fce47c9"
+  },
+  {
+    "file": "infozip_symlinks.zip",
+    "url": "https://github.com/zlib-ng/minizip-ng/blob/4.2.2/test/fuzz/unzip_fuzzer_seed_corpus/infozip_symlinks.zip",
+    "release": "4.2.2",
+    "sha256": "43e42ad8a9b59d9e3dc628100f0eed09fb7e80a33cf52f82dfe8a58eac515b54"
+  },
+  {
+    "file": "dot_dot_backslash_name.zip",
+    "url": "https://github.com/zlib-ng/minizip-ng/blob/4.2.2/test/fuzz/unzip_fuzzer_seed_corpus/dot_dot_backslash_name.zip",
+    "release": "4.2.2",
+    "sha256": "238aabc03f1d6a64c2f4c8d856552e2990a17779c376ae95e77c620af1dd836a"
+  },
+  {
+    "file": "tiny.zip",
+    "url": "https://github.com/zlib-ng/minizip-ng/blob/4.2.2/test/fuzz/unzip_fuzzer_seed_corpus/tiny.zip",
+    "release": "4.2.2",
+    "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"
+  },
+  {
+    "file": "split_test.z01",
+    "generated_by": "Info-ZIP 3.0: zip -0 -s 64k over deterministic 150000-byte payload",
+    "payload_sha256": "7dc42fb87157f36547757ce6dfe9a1465d511a0a5144e07fe9c1d673897e636d",
+    "sha256": "9df38d89106ef2e21271aeb21c23f6eb0fd4c835c21eafa9bf4b74d8c8aea2e3"
+  },
+  {
+    "file": "split_test.z02",
+    "generated_by": "Info-ZIP 3.0: zip -0 -s 64k over deterministic 150000-byte payload",
+    "payload_sha256": "7dc42fb87157f36547757ce6dfe9a1465d511a0a5144e07fe9c1d673897e636d",
+    "sha256": "dc4f4c7b5e2c922b303b3e70a3664881ae886daf9464c7a6cb7cf08a77f47c47"
+  },
+  {
+    "file": "split_test.zip",
+    "generated_by": "Info-ZIP 3.0: zip -0 -s 64k over deterministic 150000-byte payload",
+    "payload_sha256": "7dc42fb87157f36547757ce6dfe9a1465d511a0a5144e07fe9c1d673897e636d",
+    "sha256": "9efeb4a35c430a33233b668c217b3230c655bbc99fbad06a4a7b2ae5de2823e1"
+  },
+  {
+    "file": "test_read_format_7zip_empty_archive.7z",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_7zip_empty_archive.7z.uu",
+    "sha256": "6491d66cd094d06a9d871b9a8c0f799103e35f4b342b6f9e3b6ff4f475af171d",
+    "encoding": "upstream uuencode, decoded byte for byte"
+  },
+  {
+    "file": "test_read_format_7zip_encryption.7z",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_7zip_encryption.7z.uu",
+    "sha256": "91f5427859ad1391c9fb877c98e4b55213c479f39fd012882f7d112388842076",
+    "encoding": "upstream uuencode, decoded byte for byte"
+  },
+  {
+    "file": "test_read_format_7zip_encryption_header.7z",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_7zip_encryption_header.7z.uu",
+    "sha256": "6d91af6a1632666d014ea44736074b77a6722c820c8400d14e036f3b6f4538ac",
+    "encoding": "upstream uuencode, decoded byte for byte"
+  },
+  {
+    "file": "test_read_format_7zip_extract_second.7z",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_7zip_extract_second.7z.uu",
+    "sha256": "ab2122c15aeac0b5f398cbd3634b2388789eb573dc171e2d86222a7c14f74271",
+    "encoding": "upstream uuencode, decoded byte for byte"
+  },
+  {
+    "file": "test_read_format_7zip_lzma2.7z",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_7zip_lzma2.7z.uu",
+    "sha256": "12b78dbba994d4e2c604b973c233d31e6fbec23c94352dd2f0480ff619c18f5d",
+    "encoding": "upstream uuencode, decoded byte for byte"
+  },
+  {
+    "file": "test_read_format_7zip_copy_2.7z",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_7zip_copy_2.7z.uu",
+    "sha256": "076498e1fb62aa89d720e6fea478d49b3be4299676993556b8dbbb1cb2548e02",
+    "encoding": "upstream uuencode, decoded byte for byte"
+  },
+  {
+    "file": "test_read_format_7zip_symbolic_name.7z",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_7zip_symbolic_name.7z.uu",
+    "sha256": "7b9a68d6e9843d195f864b1c1e50c63ff553be9f2af1db4f0c5b2181e52f2b0b",
+    "encoding": "upstream uuencode, decoded byte for byte"
+  },
+  {
+    "file": "archiveviewer-unicode.7z",
+    "generated_by": "official 7-Zip 26.03 macOS arm64 7zz",
+    "generator_url": "https://github.com/ip7z/7zip/releases/download/26.03/7z2603-mac.tar.xz",
+    "generator_sha256": "5ca87677072c59f5602e5c49baa27d4694bacd2259b4e507f0094249d4281480",
+    "command": "7zz a -t7z -m0=lzma2 -mx=5 -ms=on -mtm=off -mta=off -mtc=off archiveviewer-unicode.7z 资料",
+    "payload": "资料/子目录/说明 📄.txt = ArchiveViewer 7z Unicode fixture\\n; 资料/空目录 is empty",
+    "payload_sha256": "d58a75bcf709ff78f6737818bc117f50fb1c449f7524335290b3d7859642e930",
+    "license": "fixture created for ArchiveViewer tests; no user data",
+    "sha256": "38df37b0dfb3070a6f351ff2d839613f9969531bbec2ca1bd1e04166ee714b57"
+  },
+  {
+    "file": "test_read_format_7zip_bzip2.7z",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_7zip_bzip2.7z.uu",
+    "sha256": "f2286e0ef4f0eadcdb10ab723fd5b5bd6d396350670cb57d2675b566983e8a50",
+    "encoding": "upstream uuencode, decoded byte for byte"
+  },
+  {
+    "file": "test_read_format_7zip_deflate.7z",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_7zip_deflate.7z.uu",
+    "sha256": "e48dd21b1f63977161994ae9e9f8c4b88dea0a42c5220c29d2a99f7c16c05587",
+    "encoding": "upstream uuencode, decoded byte for byte"
+  },
+  {
+    "file": "test_read_format_7zip_ppmd.7z",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_7zip_ppmd.7z.uu",
+    "sha256": "d377fe021f8279d6d5248ef594a36ed7f51bc34624fa110ca404e0b6ca97b120",
+    "encoding": "upstream uuencode, decoded byte for byte"
+  },
+  {
+    "file": "test_read_format_7zip_bcj2_lzma2_1.7z",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_7zip_bcj2_lzma2_1.7z.uu",
+    "sha256": "8389624dbe6f2c0be6ca50f45fad07c55c66096dc689840135bbf2ea0b242e71",
+    "encoding": "upstream uuencode, decoded byte for byte"
+  },
+  {
+    "file": "test_read_format_7zip_zstd.7z",
+    "url": "https://raw.githubusercontent.com/libarchive/libarchive/master/libarchive/test/test_read_format_7zip_zstd.7z.uu",
+    "sha256": "17687bc6200b9c7d5135cca44cf44d8d5bc57365738b1c291d818b600cc71760",
+    "encoding": "upstream uuencode, decoded byte for byte"
+  }
+]

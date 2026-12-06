@@ -1,0 +1,997 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01E05B7AC0364964B90705CB /* blake2s.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 892761E786E14424AED00C54 /* blake2s.cpp */; };
+		0543BA4264834B57A02115D9 /* rs16.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F34D3579B67E40E78CF3A326 /* rs16.cpp */; };
+		0944DDE8BEE948FCB25EA839 /* hash.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E8D97BD7AA784CA3862BA63F /* hash.cpp */; };
+		0FED553002DC4A5A91D9A536 /* extinfo.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C60C8F10EB964B4FAA72C822 /* extinfo.cpp */; };
+		1163431CE1314BD98ADE3DFC /* volume.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E607EBEF90F746AFA9FF071A /* volume.cpp */; };
+		1AA9DAB56F2B4F4689CDA4F1 /* consio.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 9D0E5B559BDD4AC58EF4C66E /* consio.cpp */; };
+		1CC115C7CDAA482B94823D6F /* rarvm.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 5177CE7DD0704153AA1FD113 /* rarvm.cpp */; };
+		2E2B784C148946F893AAB15A /* strlist.cpp in Sources */ = {isa = PBXBuildFile; fileRef = FC2ADA687BE346F5840C0AC6 /* strlist.cpp */; };
+		3443D141F19B4E98B085828E /* rar.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 6C61EA73AD8443DCB257B9B2 /* rar.cpp */; };
+		34B1A68D3B4146629D7E6608 /* getbits.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C27AC973DC7A4CA28E188A84 /* getbits.cpp */; };
+		36D7F57BA4454F5A973B4913 /* system.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 16D834375ADA42BEB34D1288 /* system.cpp */; };
+		372200DE2FCD4D9C8C4BA0F1 /* pathfn.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BEB919FB04C041ABA38CBC02 /* pathfn.cpp */; };
+		37B9BB0F6BDB49ECA560D3F7 /* filcreat.cpp in Sources */ = {isa = PBXBuildFile; fileRef = AD2CC789858B4417AB2C0B0B /* filcreat.cpp */; };
+		40AE476E5F6F46B089F47736 /* global.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E49CEB7888BD4100A9BB5504 /* global.cpp */; };
+		4F78B6DFFEE44A03B9B242E9 /* smallfn.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 15355A70E4B349BE9FBA3804 /* smallfn.cpp */; };
+		5AD95DCA61CB4D93AD6ACA50 /* list.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 5A6BB2514EE149408ECA2435 /* list.cpp */; };
+		60E6311154B44453BFE67082 /* libUnRARCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 57B3E096C1854164BAF5DA1D /* libUnRARCore.a */; };
+		67E35B578FA3462D89E3E259 /* secpassword.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 173C1BF2DB2F4969807706C6 /* secpassword.cpp */; };
+		713A89DA9D774E0CB0400AB9 /* rawread.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 2222DB3364A0426B94E29ABE /* rawread.cpp */; };
+		7E9EE0CE8883410EA87F7DF3 /* options.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 012CE846F5F34A1CA590C937 /* options.cpp */; };
+		7F288F5B7C7948C9927BA1C1 /* extract.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 02C24A9C02404AD6A7AFB9D9 /* extract.cpp */; };
+		834B1D1329DC4757A3E5F4C9 /* resource.cpp in Sources */ = {isa = PBXBuildFile; fileRef = ECAD3B0368D243A383E49FC4 /* resource.cpp */; };
+		84DD5D9D79FC41B4B93A3979 /* arcread.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 765D86461799456BBA50C6CC /* arcread.cpp */; };
+		87F1BB08AB5D400DA6AA15DE /* dll.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 5A63DDF8114D43DEAF38D79A /* dll.cpp */; };
+		8A05244DBA354161815C94BB /* filestr.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 4A321B27674A47F98189D258 /* filestr.cpp */; };
+		8A71D04DC25F45F1A21B76E9 /* match.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 9EF741E56B00413085D3EA65 /* match.cpp */; };
+		8CF45B6807C548C99C1003D0 /* scantree.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 85D7D11BE98A4678A685642B /* scantree.cpp */; };
+		8F142C3AD8A741A4A926647D /* crc.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E43EB0FEB8514668B7ED8948 /* crc.cpp */; };
+		95E1F08E363D468596949F7B /* sha256.cpp in Sources */ = {isa = PBXBuildFile; fileRef = B52590E019C1456DB819A938 /* sha256.cpp */; };
+		9A960C2214414AC986D8007F /* qopen.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E1CA591F12F940EB8D72C4E5 /* qopen.cpp */; };
+		9D78BE10FFFE4364915B2585 /* find.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CDF3BDEBFA1740C79E36D415 /* find.cpp */; };
+		9E7BAAA87A6A4736AADC91F2 /* file.cpp in Sources */ = {isa = PBXBuildFile; fileRef = B6E935108ED74F9694D50D9C /* file.cpp */; };
+		A10000000000000000000001 /* mz_crypt.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* mz_crypt.c */; };
+		A10000000000000000000002 /* mz_os.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* mz_os.c */; };
+		A10000000000000000000003 /* mz_strm.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* mz_strm.c */; };
+		A10000000000000000000004 /* mz_strm_buf.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* mz_strm_buf.c */; };
+		A10000000000000000000005 /* mz_strm_mem.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* mz_strm_mem.c */; };
+		A10000000000000000000006 /* mz_strm_split.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* mz_strm_split.c */; };
+		A10000000000000000000007 /* mz_zip.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* mz_zip.c */; };
+		A10000000000000000000008 /* mz_zip_rw.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* mz_zip_rw.c */; };
+		A10000000000000000000009 /* mz_strm_zlib.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* mz_strm_zlib.c */; };
+		A1000000000000000000000A /* mz_os_posix.c in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* mz_os_posix.c */; };
+		A1000000000000000000000B /* mz_strm_os_posix.c in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000B /* mz_strm_os_posix.c */; };
+		A1000000000000000000000C /* mz_crypt_apple.c in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* mz_crypt_apple.c */; };
+		A1000000000000000000000D /* mz_strm_pkcrypt.c in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* mz_strm_pkcrypt.c */; };
+		A1000000000000000000000E /* mz_strm_wzaes.c in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000E /* mz_strm_wzaes.c */; };
+		A10000000000000000000020 /* libMinizipCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = A40000000000000000000001 /* libMinizipCore.a */; };
+		A1230164AF1441FD917AD6ED /* errhnd.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 369D09E7BA494691914802E3 /* errhnd.cpp */; };
+		A74A69226DB24F43A5177961 /* archive.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 01DCCADA27C0495DA6D89037 /* archive.cpp */; };
+		BE770A2168834E17818A9BFC /* filefn.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 26FB50EAFD284F8C9B63F2BF /* filefn.cpp */; };
+		C506573F57A6415CA2AB3A07 /* cmddata.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 335D143D9B0648129E460616 /* cmddata.cpp */; };
+		C520A85CBCDF42819672F3BF /* ui.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 1FEB2D59AACA4FB9B5BB969E /* ui.cpp */; };
+		CE3534189CE54BD3A467DF25 /* unicode.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 8DA132AE3D4E45929B4DE370 /* unicode.cpp */; };
+		CEB9D173ED1D40C7A0C8F99B /* rijndael.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 40A4E42E0481496286EB8014 /* rijndael.cpp */; };
+		D038CC5A3ED54DB1BCBABFEF /* timefn.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 174DBF852F34490D823D8567 /* timefn.cpp */; };
+		D8CF1E5E9847444FA48E33C1 /* encname.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 3BB18273F5554575A8314D1C /* encname.cpp */; };
+		DB634B7FBFF34F47BB337758 /* threadpool.cpp in Sources */ = {isa = PBXBuildFile; fileRef = ECB941E75AA047249A5CC374 /* threadpool.cpp */; };
+		E10B18600E4F49DD9E30979B /* unpack.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 0A9F03355DCA431893FB1BC9 /* unpack.cpp */; };
+		E7FF7DD9683341AAAFDF9998 /* largepage.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7C0AAEAA58FE496392AD5122 /* largepage.cpp */; };
+		EC796403F70547D2BDD48543 /* rdwrfn.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 93C7DD4906C44B38AEEBAA28 /* rdwrfn.cpp */; };
+		F1E10198089D44C683FCB15C /* sha1.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 32437D77537046608CF9B0CB /* sha1.cpp */; };
+		F516A1720B1A421AB9FFA574 /* crypt.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 92C0760187AA439798BF6D24 /* crypt.cpp */; };
+		FBDDD09B92CE4BE186A300BD /* headers.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 3E15DC3397374CFF9EFFF5C7 /* headers.cpp */; };
+		FE45987A76BC4CA49FF3F933 /* strfn.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D540A2D52F1D402ABD74D959 /* strfn.cpp */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		257402965BBB4399B853153B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D0EF706C305193F400AC9A69 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 694E06CB84EA4EABA38807B3;
+			remoteInfo = UnRARCore;
+		};
+		8C52ADE51CD6400CAFA92D00 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D0EF706C305193F400AC9A69 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D0EF7073305193F400AC9A69;
+			remoteInfo = ArchiveViewer;
+		};
+		A40000000000000000000004 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D0EF706C305193F400AC9A69 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A40000000000000000000000;
+			remoteInfo = MinizipCore;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		012CE846F5F34A1CA590C937 /* options.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = options.cpp; sourceTree = "<group>"; };
+		01DCCADA27C0495DA6D89037 /* archive.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = archive.cpp; sourceTree = "<group>"; };
+		02C24A9C02404AD6A7AFB9D9 /* extract.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = extract.cpp; sourceTree = "<group>"; };
+		0A9F03355DCA431893FB1BC9 /* unpack.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = unpack.cpp; sourceTree = "<group>"; };
+		15355A70E4B349BE9FBA3804 /* smallfn.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = smallfn.cpp; sourceTree = "<group>"; };
+		16D834375ADA42BEB34D1288 /* system.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = system.cpp; sourceTree = "<group>"; };
+		173C1BF2DB2F4969807706C6 /* secpassword.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = secpassword.cpp; sourceTree = "<group>"; };
+		174DBF852F34490D823D8567 /* timefn.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = timefn.cpp; sourceTree = "<group>"; };
+		1FEB2D59AACA4FB9B5BB969E /* ui.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ui.cpp; sourceTree = "<group>"; };
+		2222DB3364A0426B94E29ABE /* rawread.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = rawread.cpp; sourceTree = "<group>"; };
+		26FB50EAFD284F8C9B63F2BF /* filefn.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = filefn.cpp; sourceTree = "<group>"; };
+		32437D77537046608CF9B0CB /* sha1.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = sha1.cpp; sourceTree = "<group>"; };
+		335D143D9B0648129E460616 /* cmddata.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = cmddata.cpp; sourceTree = "<group>"; };
+		369D09E7BA494691914802E3 /* errhnd.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = errhnd.cpp; sourceTree = "<group>"; };
+		3BB18273F5554575A8314D1C /* encname.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = encname.cpp; sourceTree = "<group>"; };
+		3E15DC3397374CFF9EFFF5C7 /* headers.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = headers.cpp; sourceTree = "<group>"; };
+		40A4E42E0481496286EB8014 /* rijndael.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = rijndael.cpp; sourceTree = "<group>"; };
+		4A321B27674A47F98189D258 /* filestr.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = filestr.cpp; sourceTree = "<group>"; };
+		5177CE7DD0704153AA1FD113 /* rarvm.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = rarvm.cpp; sourceTree = "<group>"; };
+		57B3E096C1854164BAF5DA1D /* libUnRARCore.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libUnRARCore.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		5A63DDF8114D43DEAF38D79A /* dll.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = dll.cpp; sourceTree = "<group>"; };
+		5A6BB2514EE149408ECA2435 /* list.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = list.cpp; sourceTree = "<group>"; };
+		6C61EA73AD8443DCB257B9B2 /* rar.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = rar.cpp; sourceTree = "<group>"; };
+		765D86461799456BBA50C6CC /* arcread.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = arcread.cpp; sourceTree = "<group>"; };
+		7C0AAEAA58FE496392AD5122 /* largepage.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = largepage.cpp; sourceTree = "<group>"; };
+		7F68D44317A845B995246BC2 /* ArchiveViewerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = ArchiveViewerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		85D7D11BE98A4678A685642B /* scantree.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = scantree.cpp; sourceTree = "<group>"; };
+		892761E786E14424AED00C54 /* blake2s.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = blake2s.cpp; sourceTree = "<group>"; };
+		8DA132AE3D4E45929B4DE370 /* unicode.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = unicode.cpp; sourceTree = "<group>"; };
+		92C0760187AA439798BF6D24 /* crypt.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = crypt.cpp; sourceTree = "<group>"; };
+		93C7DD4906C44B38AEEBAA28 /* rdwrfn.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = rdwrfn.cpp; sourceTree = "<group>"; };
+		9D0E5B559BDD4AC58EF4C66E /* consio.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = consio.cpp; sourceTree = "<group>"; };
+		9EF741E56B00413085D3EA65 /* match.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = match.cpp; sourceTree = "<group>"; };
+		A20000000000000000000001 /* mz_crypt.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mz_crypt.c; sourceTree = "<group>"; };
+		A20000000000000000000002 /* mz_os.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mz_os.c; sourceTree = "<group>"; };
+		A20000000000000000000003 /* mz_strm.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mz_strm.c; sourceTree = "<group>"; };
+		A20000000000000000000004 /* mz_strm_buf.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mz_strm_buf.c; sourceTree = "<group>"; };
+		A20000000000000000000005 /* mz_strm_mem.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mz_strm_mem.c; sourceTree = "<group>"; };
+		A20000000000000000000006 /* mz_strm_split.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mz_strm_split.c; sourceTree = "<group>"; };
+		A20000000000000000000007 /* mz_zip.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mz_zip.c; sourceTree = "<group>"; };
+		A20000000000000000000008 /* mz_zip_rw.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mz_zip_rw.c; sourceTree = "<group>"; };
+		A20000000000000000000009 /* mz_strm_zlib.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mz_strm_zlib.c; sourceTree = "<group>"; };
+		A2000000000000000000000A /* mz_os_posix.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mz_os_posix.c; sourceTree = "<group>"; };
+		A2000000000000000000000B /* mz_strm_os_posix.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mz_strm_os_posix.c; sourceTree = "<group>"; };
+		A2000000000000000000000C /* mz_crypt_apple.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mz_crypt_apple.c; sourceTree = "<group>"; };
+		A2000000000000000000000D /* mz_strm_pkcrypt.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mz_strm_pkcrypt.c; sourceTree = "<group>"; };
+		A2000000000000000000000E /* mz_strm_wzaes.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = mz_strm_wzaes.c; sourceTree = "<group>"; };
+		A40000000000000000000001 /* libMinizipCore.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libMinizipCore.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD2CC789858B4417AB2C0B0B /* filcreat.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = filcreat.cpp; sourceTree = "<group>"; };
+		B52590E019C1456DB819A938 /* sha256.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = sha256.cpp; sourceTree = "<group>"; };
+		B6E935108ED74F9694D50D9C /* file.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = file.cpp; sourceTree = "<group>"; };
+		BEB919FB04C041ABA38CBC02 /* pathfn.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = pathfn.cpp; sourceTree = "<group>"; };
+		C27AC973DC7A4CA28E188A84 /* getbits.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = getbits.cpp; sourceTree = "<group>"; };
+		C60C8F10EB964B4FAA72C822 /* extinfo.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = extinfo.cpp; sourceTree = "<group>"; };
+		CDF3BDEBFA1740C79E36D415 /* find.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = find.cpp; sourceTree = "<group>"; };
+		D0EF7074305193F400AC9A69 /* ArchiveViewer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ArchiveViewer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D540A2D52F1D402ABD74D959 /* strfn.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = strfn.cpp; sourceTree = "<group>"; };
+		E1CA591F12F940EB8D72C4E5 /* qopen.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = qopen.cpp; sourceTree = "<group>"; };
+		E43EB0FEB8514668B7ED8948 /* crc.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = crc.cpp; sourceTree = "<group>"; };
+		E49CEB7888BD4100A9BB5504 /* global.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = global.cpp; sourceTree = "<group>"; };
+		E607EBEF90F746AFA9FF071A /* volume.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = volume.cpp; sourceTree = "<group>"; };
+		E8D97BD7AA784CA3862BA63F /* hash.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = hash.cpp; sourceTree = "<group>"; };
+		ECAD3B0368D243A383E49FC4 /* resource.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = resource.cpp; sourceTree = "<group>"; };
+		ECB941E75AA047249A5CC374 /* threadpool.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = threadpool.cpp; sourceTree = "<group>"; };
+		F34D3579B67E40E78CF3A326 /* rs16.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = rs16.cpp; sourceTree = "<group>"; };
+		FC2ADA687BE346F5840C0AC6 /* strlist.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = strlist.cpp; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		934AB5D2E9BE4BE083186882 /* ArchiveViewerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ArchiveViewerTests;
+			sourceTree = "<group>";
+		};
+		D0EF7076305193F400AC9A69 /* ArchiveViewer */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ArchiveViewer;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		853A9126BD864FAF943C2E93 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D0EF7071305193F400AC9A69 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60E6311154B44453BFE67082 /* libUnRARCore.a in Frameworks */,
+				A10000000000000000000020 /* libMinizipCore.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3C7AA20E831E4BE682BCD5C3 /* UnRARCore */ = {
+			isa = PBXGroup;
+			children = (
+				6C61EA73AD8443DCB257B9B2 /* rar.cpp */,
+				FC2ADA687BE346F5840C0AC6 /* strlist.cpp */,
+				D540A2D52F1D402ABD74D959 /* strfn.cpp */,
+				BEB919FB04C041ABA38CBC02 /* pathfn.cpp */,
+				15355A70E4B349BE9FBA3804 /* smallfn.cpp */,
+				E49CEB7888BD4100A9BB5504 /* global.cpp */,
+				B6E935108ED74F9694D50D9C /* file.cpp */,
+				26FB50EAFD284F8C9B63F2BF /* filefn.cpp */,
+				AD2CC789858B4417AB2C0B0B /* filcreat.cpp */,
+				01DCCADA27C0495DA6D89037 /* archive.cpp */,
+				765D86461799456BBA50C6CC /* arcread.cpp */,
+				8DA132AE3D4E45929B4DE370 /* unicode.cpp */,
+				16D834375ADA42BEB34D1288 /* system.cpp */,
+				92C0760187AA439798BF6D24 /* crypt.cpp */,
+				E43EB0FEB8514668B7ED8948 /* crc.cpp */,
+				2222DB3364A0426B94E29ABE /* rawread.cpp */,
+				3BB18273F5554575A8314D1C /* encname.cpp */,
+				ECAD3B0368D243A383E49FC4 /* resource.cpp */,
+				9EF741E56B00413085D3EA65 /* match.cpp */,
+				174DBF852F34490D823D8567 /* timefn.cpp */,
+				93C7DD4906C44B38AEEBAA28 /* rdwrfn.cpp */,
+				9D0E5B559BDD4AC58EF4C66E /* consio.cpp */,
+				012CE846F5F34A1CA590C937 /* options.cpp */,
+				369D09E7BA494691914802E3 /* errhnd.cpp */,
+				5177CE7DD0704153AA1FD113 /* rarvm.cpp */,
+				173C1BF2DB2F4969807706C6 /* secpassword.cpp */,
+				40A4E42E0481496286EB8014 /* rijndael.cpp */,
+				C27AC973DC7A4CA28E188A84 /* getbits.cpp */,
+				32437D77537046608CF9B0CB /* sha1.cpp */,
+				B52590E019C1456DB819A938 /* sha256.cpp */,
+				892761E786E14424AED00C54 /* blake2s.cpp */,
+				E8D97BD7AA784CA3862BA63F /* hash.cpp */,
+				C60C8F10EB964B4FAA72C822 /* extinfo.cpp */,
+				02C24A9C02404AD6A7AFB9D9 /* extract.cpp */,
+				E607EBEF90F746AFA9FF071A /* volume.cpp */,
+				5A6BB2514EE149408ECA2435 /* list.cpp */,
+				CDF3BDEBFA1740C79E36D415 /* find.cpp */,
+				0A9F03355DCA431893FB1BC9 /* unpack.cpp */,
+				3E15DC3397374CFF9EFFF5C7 /* headers.cpp */,
+				ECB941E75AA047249A5CC374 /* threadpool.cpp */,
+				F34D3579B67E40E78CF3A326 /* rs16.cpp */,
+				335D143D9B0648129E460616 /* cmddata.cpp */,
+				1FEB2D59AACA4FB9B5BB969E /* ui.cpp */,
+				7C0AAEAA58FE496392AD5122 /* largepage.cpp */,
+				4A321B27674A47F98189D258 /* filestr.cpp */,
+				85D7D11BE98A4678A685642B /* scantree.cpp */,
+				5A63DDF8114D43DEAF38D79A /* dll.cpp */,
+				E1CA591F12F940EB8D72C4E5 /* qopen.cpp */,
+			);
+			name = UnRARCore;
+			path = ThirdParty/UnRAR;
+			sourceTree = "<group>";
+		};
+		A30000000000000000000000 /* MinizipCore */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* mz_crypt.c */,
+				A20000000000000000000002 /* mz_os.c */,
+				A20000000000000000000003 /* mz_strm.c */,
+				A20000000000000000000004 /* mz_strm_buf.c */,
+				A20000000000000000000005 /* mz_strm_mem.c */,
+				A20000000000000000000006 /* mz_strm_split.c */,
+				A20000000000000000000007 /* mz_zip.c */,
+				A20000000000000000000008 /* mz_zip_rw.c */,
+				A20000000000000000000009 /* mz_strm_zlib.c */,
+				A2000000000000000000000A /* mz_os_posix.c */,
+				A2000000000000000000000B /* mz_strm_os_posix.c */,
+				A2000000000000000000000C /* mz_crypt_apple.c */,
+				A2000000000000000000000D /* mz_strm_pkcrypt.c */,
+				A2000000000000000000000E /* mz_strm_wzaes.c */,
+			);
+			name = MinizipCore;
+			path = "ThirdParty/minizip-ng";
+			sourceTree = "<group>";
+		};
+		D0EF706B305193F400AC9A69 = {
+			isa = PBXGroup;
+			children = (
+				D0EF7076305193F400AC9A69 /* ArchiveViewer */,
+				D0EF7075305193F400AC9A69 /* Products */,
+				3C7AA20E831E4BE682BCD5C3 /* UnRARCore */,
+				A30000000000000000000000 /* MinizipCore */,
+				934AB5D2E9BE4BE083186882 /* ArchiveViewerTests */,
+			);
+			sourceTree = "<group>";
+		};
+		D0EF7075305193F400AC9A69 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D0EF7074305193F400AC9A69 /* ArchiveViewer.app */,
+				57B3E096C1854164BAF5DA1D /* libUnRARCore.a */,
+				A40000000000000000000001 /* libMinizipCore.a */,
+				7F68D44317A845B995246BC2 /* ArchiveViewerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		694E06CB84EA4EABA38807B3 /* UnRARCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9BD849E8B2AB4C99BA37A341 /* Build configuration list for PBXNativeTarget "UnRARCore" */;
+			buildPhases = (
+				22589CA88C2E48FF85B424FD /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = UnRARCore;
+			productName = UnRARCore;
+			productReference = 57B3E096C1854164BAF5DA1D /* libUnRARCore.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		A40000000000000000000000 /* MinizipCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A40000000000000000000008 /* Build configuration list for PBXNativeTarget "MinizipCore" */;
+			buildPhases = (
+				A40000000000000000000002 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MinizipCore;
+			productName = MinizipCore;
+			productReference = A40000000000000000000001 /* libMinizipCore.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		B07D872864C8479397D989C2 /* ArchiveViewerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C0A8F1CB94344661B8E71B67 /* Build configuration list for PBXNativeTarget "ArchiveViewerTests" */;
+			buildPhases = (
+				966248D1D42D43369DCD5E40 /* Sources */,
+				853A9126BD864FAF943C2E93 /* Frameworks */,
+				96855E709C7441E4980B400C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				45B6262D76CD42799CAC2680 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				934AB5D2E9BE4BE083186882 /* ArchiveViewerTests */,
+			);
+			name = ArchiveViewerTests;
+			productName = ArchiveViewerTests;
+			productReference = 7F68D44317A845B995246BC2 /* ArchiveViewerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D0EF7073305193F400AC9A69 /* ArchiveViewer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0EF707F305193F500AC9A69 /* Build configuration list for PBXNativeTarget "ArchiveViewer" */;
+			buildPhases = (
+				B70000000000000000000001 /* Build SevenZipCore */,
+				D0EF7070305193F400AC9A69 /* Sources */,
+				D0EF7071305193F400AC9A69 /* Frameworks */,
+				D0EF7072305193F400AC9A69 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6DB291DBF96646DA8FFDD830 /* PBXTargetDependency */,
+				A40000000000000000000003 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D0EF7076305193F400AC9A69 /* ArchiveViewer */,
+			);
+			name = ArchiveViewer;
+			packageProductDependencies = (
+			);
+			productName = ArchiveViewer;
+			productReference = D0EF7074305193F400AC9A69 /* ArchiveViewer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D0EF706C305193F400AC9A69 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					D0EF7073305193F400AC9A69 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+				};
+			};
+			buildConfigurationList = D0EF706F305193F400AC9A69 /* Build configuration list for PBXProject "ArchiveViewer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D0EF706B305193F400AC9A69;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D0EF7075305193F400AC9A69 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D0EF7073305193F400AC9A69 /* ArchiveViewer */,
+				694E06CB84EA4EABA38807B3 /* UnRARCore */,
+				A40000000000000000000000 /* MinizipCore */,
+				B07D872864C8479397D989C2 /* ArchiveViewerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		96855E709C7441E4980B400C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D0EF7072305193F400AC9A69 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		B70000000000000000000001 /* Build SevenZipCore */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Build SevenZipCore";
+			outputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/libSevenZipCore.a",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/zsh;
+			shellScript = "\"${SRCROOT}/Scripts/build-sevenzip.sh\"";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		22589CA88C2E48FF85B424FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3443D141F19B4E98B085828E /* rar.cpp in Sources */,
+				2E2B784C148946F893AAB15A /* strlist.cpp in Sources */,
+				FE45987A76BC4CA49FF3F933 /* strfn.cpp in Sources */,
+				372200DE2FCD4D9C8C4BA0F1 /* pathfn.cpp in Sources */,
+				4F78B6DFFEE44A03B9B242E9 /* smallfn.cpp in Sources */,
+				40AE476E5F6F46B089F47736 /* global.cpp in Sources */,
+				9E7BAAA87A6A4736AADC91F2 /* file.cpp in Sources */,
+				BE770A2168834E17818A9BFC /* filefn.cpp in Sources */,
+				37B9BB0F6BDB49ECA560D3F7 /* filcreat.cpp in Sources */,
+				A74A69226DB24F43A5177961 /* archive.cpp in Sources */,
+				84DD5D9D79FC41B4B93A3979 /* arcread.cpp in Sources */,
+				CE3534189CE54BD3A467DF25 /* unicode.cpp in Sources */,
+				36D7F57BA4454F5A973B4913 /* system.cpp in Sources */,
+				F516A1720B1A421AB9FFA574 /* crypt.cpp in Sources */,
+				8F142C3AD8A741A4A926647D /* crc.cpp in Sources */,
+				713A89DA9D774E0CB0400AB9 /* rawread.cpp in Sources */,
+				D8CF1E5E9847444FA48E33C1 /* encname.cpp in Sources */,
+				834B1D1329DC4757A3E5F4C9 /* resource.cpp in Sources */,
+				8A71D04DC25F45F1A21B76E9 /* match.cpp in Sources */,
+				D038CC5A3ED54DB1BCBABFEF /* timefn.cpp in Sources */,
+				EC796403F70547D2BDD48543 /* rdwrfn.cpp in Sources */,
+				1AA9DAB56F2B4F4689CDA4F1 /* consio.cpp in Sources */,
+				7E9EE0CE8883410EA87F7DF3 /* options.cpp in Sources */,
+				A1230164AF1441FD917AD6ED /* errhnd.cpp in Sources */,
+				1CC115C7CDAA482B94823D6F /* rarvm.cpp in Sources */,
+				67E35B578FA3462D89E3E259 /* secpassword.cpp in Sources */,
+				CEB9D173ED1D40C7A0C8F99B /* rijndael.cpp in Sources */,
+				34B1A68D3B4146629D7E6608 /* getbits.cpp in Sources */,
+				F1E10198089D44C683FCB15C /* sha1.cpp in Sources */,
+				95E1F08E363D468596949F7B /* sha256.cpp in Sources */,
+				01E05B7AC0364964B90705CB /* blake2s.cpp in Sources */,
+				0944DDE8BEE948FCB25EA839 /* hash.cpp in Sources */,
+				0FED553002DC4A5A91D9A536 /* extinfo.cpp in Sources */,
+				7F288F5B7C7948C9927BA1C1 /* extract.cpp in Sources */,
+				1163431CE1314BD98ADE3DFC /* volume.cpp in Sources */,
+				5AD95DCA61CB4D93AD6ACA50 /* list.cpp in Sources */,
+				9D78BE10FFFE4364915B2585 /* find.cpp in Sources */,
+				E10B18600E4F49DD9E30979B /* unpack.cpp in Sources */,
+				FBDDD09B92CE4BE186A300BD /* headers.cpp in Sources */,
+				DB634B7FBFF34F47BB337758 /* threadpool.cpp in Sources */,
+				0543BA4264834B57A02115D9 /* rs16.cpp in Sources */,
+				C506573F57A6415CA2AB3A07 /* cmddata.cpp in Sources */,
+				C520A85CBCDF42819672F3BF /* ui.cpp in Sources */,
+				E7FF7DD9683341AAAFDF9998 /* largepage.cpp in Sources */,
+				8A05244DBA354161815C94BB /* filestr.cpp in Sources */,
+				8CF45B6807C548C99C1003D0 /* scantree.cpp in Sources */,
+				87F1BB08AB5D400DA6AA15DE /* dll.cpp in Sources */,
+				9A960C2214414AC986D8007F /* qopen.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		966248D1D42D43369DCD5E40 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A40000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* mz_crypt.c in Sources */,
+				A10000000000000000000002 /* mz_os.c in Sources */,
+				A10000000000000000000003 /* mz_strm.c in Sources */,
+				A10000000000000000000004 /* mz_strm_buf.c in Sources */,
+				A10000000000000000000005 /* mz_strm_mem.c in Sources */,
+				A10000000000000000000006 /* mz_strm_split.c in Sources */,
+				A10000000000000000000007 /* mz_zip.c in Sources */,
+				A10000000000000000000008 /* mz_zip_rw.c in Sources */,
+				A10000000000000000000009 /* mz_strm_zlib.c in Sources */,
+				A1000000000000000000000A /* mz_os_posix.c in Sources */,
+				A1000000000000000000000B /* mz_strm_os_posix.c in Sources */,
+				A1000000000000000000000C /* mz_crypt_apple.c in Sources */,
+				A1000000000000000000000D /* mz_strm_pkcrypt.c in Sources */,
+				A1000000000000000000000E /* mz_strm_wzaes.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D0EF7070305193F400AC9A69 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		45B6262D76CD42799CAC2680 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D0EF7073305193F400AC9A69 /* ArchiveViewer */;
+			targetProxy = 8C52ADE51CD6400CAFA92D00 /* PBXContainerItemProxy */;
+		};
+		6DB291DBF96646DA8FFDD830 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 694E06CB84EA4EABA38807B3 /* UnRARCore */;
+			targetProxy = 257402965BBB4399B853153B /* PBXContainerItemProxy */;
+		};
+		A40000000000000000000003 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A40000000000000000000000 /* MinizipCore */;
+			targetProxy = A40000000000000000000004 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		36A3A0E7D330483AB17CEC81 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/ThirdParty/UnRAR";
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.jonycodedev.archiveviewer.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ArchiveViewer.app/Contents/MacOS/ArchiveViewer";
+			};
+			name = Release;
+		};
+		4A8423EB7D624DE393FC2112 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/ThirdParty/UnRAR";
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.jonycodedev.archiveviewer.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ArchiveViewer.app/Contents/MacOS/ArchiveViewer";
+			};
+			name = Debug;
+		};
+		5D636CDFBE5C49FD9FA5CC32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++11";
+				CLANG_CXX_LIBRARY = "libc++";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PRECOMPILE_PREFIX_HEADER = NO;
+				GCC_PREFIX_HEADER = "$(SRCROOT)/UnRARBuild/UnRARPlatform.hpp";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					RARDLL,
+					RAR_SMP,
+					"_FILE_OFFSET_BITS=64",
+					_LARGEFILE_SOURCE,
+				);
+				GCC_WARN_INHIBIT_ALL_WARNINGS = YES;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/ThirdParty/UnRAR";
+				OTHER_LIBTOOLFLAGS = "-no_warning_for_no_symbols";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		8AC4655B638245B398DFEDBA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++11";
+				CLANG_CXX_LIBRARY = "libc++";
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PRECOMPILE_PREFIX_HEADER = NO;
+				GCC_PREFIX_HEADER = "$(SRCROOT)/UnRARBuild/UnRARPlatform.hpp";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					RARDLL,
+					RAR_SMP,
+					"_FILE_OFFSET_BITS=64",
+					_LARGEFILE_SOURCE,
+				);
+				GCC_WARN_INHIBIT_ALL_WARNINGS = YES;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/ThirdParty/UnRAR";
+				OTHER_LIBTOOLFLAGS = "-no_warning_for_no_symbols";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		A40000000000000000000006 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					HAVE_ZLIB,
+					ZLIB_COMPAT,
+					HAVE_PKCRYPT,
+					HAVE_WZAES,
+					HAVE_ICONV,
+					HAVE_ARC4RANDOM_BUF,
+					MZ_ZIP_NO_COMPRESSION,
+					"_POSIX_C_SOURCE=200809L",
+					_BSD_SOURCE,
+					_DEFAULT_SOURCE,
+					_DARWIN_C_SOURCE,
+				);
+				GCC_WARN_INHIBIT_ALL_WARNINGS = YES;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/ThirdParty/minizip-ng";
+				OTHER_LIBTOOLFLAGS = "-no_warning_for_no_symbols";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		A40000000000000000000007 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					HAVE_ZLIB,
+					ZLIB_COMPAT,
+					HAVE_PKCRYPT,
+					HAVE_WZAES,
+					HAVE_ICONV,
+					HAVE_ARC4RANDOM_BUF,
+					MZ_ZIP_NO_COMPRESSION,
+					"_POSIX_C_SOURCE=200809L",
+					_BSD_SOURCE,
+					_DEFAULT_SOURCE,
+					_DARWIN_C_SOURCE,
+				);
+				GCC_WARN_INHIBIT_ALL_WARNINGS = YES;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/ThirdParty/minizip-ng";
+				OTHER_LIBTOOLFLAGS = "-no_warning_for_no_symbols";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		D0EF707D305193F500AC9A69 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D0EF707E305193F500AC9A69 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D0EF7080305193F500AC9A69 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 7;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					RARDLL,
+					RAR_SMP,
+					Z7_EXTRACT_ONLY,
+					Z7_ST,
+					"_FILE_OFFSET_BITS=64",
+					_LARGEFILE_SOURCE,
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/ThirdParty/UnRAR",
+					"$(SRCROOT)/ThirdParty/minizip-ng",
+					"$(SRCROOT)/ThirdParty/7zip",
+				);
+				INFOPLIST_FILE = "Config/ArchiveViewer-Info.plist";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-force_load",
+					"$(BUILT_PRODUCTS_DIR)/libSevenZipCore.a",
+					"-lz",
+					"-liconv",
+					"-framework",
+					Security,
+					"-framework",
+					CoreFoundation,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.jonycodedev.archiveviewer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "ArchiveViewer/ArchiveViewer-Bridging-Header.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		D0EF7081305193F500AC9A69 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 7;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					RARDLL,
+					RAR_SMP,
+					Z7_EXTRACT_ONLY,
+					Z7_ST,
+					"_FILE_OFFSET_BITS=64",
+					_LARGEFILE_SOURCE,
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/ThirdParty/UnRAR",
+					"$(SRCROOT)/ThirdParty/minizip-ng",
+					"$(SRCROOT)/ThirdParty/7zip",
+				);
+				INFOPLIST_FILE = "Config/ArchiveViewer-Info.plist";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-force_load",
+					"$(BUILT_PRODUCTS_DIR)/libSevenZipCore.a",
+					"-lz",
+					"-liconv",
+					"-framework",
+					Security,
+					"-framework",
+					CoreFoundation,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.jonycodedev.archiveviewer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "ArchiveViewer/ArchiveViewer-Bridging-Header.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9BD849E8B2AB4C99BA37A341 /* Build configuration list for PBXNativeTarget "UnRARCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5D636CDFBE5C49FD9FA5CC32 /* Debug */,
+				8AC4655B638245B398DFEDBA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A40000000000000000000008 /* Build configuration list for PBXNativeTarget "MinizipCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A40000000000000000000006 /* Debug */,
+				A40000000000000000000007 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C0A8F1CB94344661B8E71B67 /* Build configuration list for PBXNativeTarget "ArchiveViewerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A8423EB7D624DE393FC2112 /* Debug */,
+				36A3A0E7D330483AB17CEC81 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D0EF706F305193F400AC9A69 /* Build configuration list for PBXProject "ArchiveViewer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0EF707D305193F500AC9A69 /* Debug */,
+				D0EF707E305193F500AC9A69 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D0EF707F305193F500AC9A69 /* Build configuration list for PBXNativeTarget "ArchiveViewer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0EF7080305193F500AC9A69 /* Debug */,
+				D0EF7081305193F500AC9A69 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D0EF706C305193F400AC9A69 /* Project object */;
+}

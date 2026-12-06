@@ -1,0 +1,32 @@
+Component: 7-Zip source code (7z read/extract subset)
+Upstream: https://github.com/ip7z/7zip
+Release tag: 26.03
+Source archive: https://github.com/ip7z/7zip/archive/refs/tags/26.03.tar.gz
+Source archive SHA-256: 74b11efd8559f9b3dc652e89dc8ebdf4acb66e514a745e44cf75582cdf4512fd
+Downloaded: 2026-09-29
+License: chiefly GNU LGPL 2.1 or later; some upstream files are public domain.
+See DOC/License.txt and DOC/copying.txt for the file-level terms.
+
+Integration/SevenZipCore.mk selects the official Format7zExtract makefile's 7z
+read/extract modules, their codecs, AES and checksums, and required macOS
+portable support. It does not build the 7-Zip CLI, RAR decoders, archive writer,
+or Zstandard/LZFSE decoder. The full upstream source archive is retained in this
+directory for provenance; only the manifest's files enter the App's static lib.
+
+Local patch: CPP/7zip/Archive/7z/7zDecode.cpp adds a thread-local dictionary
+limit preflight before decoder properties are applied. LZMA, LZMA2 and PPMd
+dictionary requirements above the user-approved limit return E_ABORT, carrying
+the required size to the Bridge for a retry prompt. This does not alter the
+decoding algorithms. The Bridge also serializes library calls and validates
+paths and volumes outside upstream code.
+
+Local patch: C/CpuArch.h recognizes ARCHIVEVIEWER_STRICT_ALIGNMENT to select
+upstream's byte-wise integer accessors on arm64. The original fast path casts
+arbitrary 7z header bytes to UInt64 pointers; UBSan reported a misaligned
+load in 7zIn.cpp:1651. This switch avoids that C/C++ undefined behavior
+without changing decoded data.
+
+This project currently builds a locally signed, local-use App. Before distributing
+the statically linked App to others, separately review LGPL obligations, including
+the ability for recipients to relink a modified 7-Zip library and associated
+notices/source availability. No assertion of redistribution compliance is made.

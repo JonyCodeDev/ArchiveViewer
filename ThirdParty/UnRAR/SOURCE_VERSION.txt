@@ -1,0 +1,7 @@
+Source URL: https://www.rarlab.com/rar/unrarsrc-7.2.7.tar.gz
+Package name: unrarsrc-7.2.7.tar.gz
+version.hpp: 7.23 (2026-06-27), beta 0
+Library API version: 10
+Retrieved: 2026-09-09
+Unmodified official source; decode only. See license.txt and acknow.txt.
+01d903a7dcf413cb2925696d7796e48e38d471f79bfe7ef3ad2aebf6c12dbefd  /private/tmp/archiveviewer-unrarsrc-7.2.7.tar.gz
